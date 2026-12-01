@@ -1,0 +1,13 @@
+<!doctype html>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dummy Todo</title>
+<style>
+body{font:16px system-ui;max-width:420px;margin:40px auto;padding:0 16px}
+li{cursor:pointer;padding:4px 0}.d{text-decoration:line-through;opacity:.5}
+</style>
+<h1>Dummy Todo</h1>
+<form id=f><input id=i placeholder="Add task" required> <button>Add</button></form>
+<ul id=l></ul>
+<script>
+f.onsubmit=e=>{e.preventDefault();const li=document.createElement('li');li.textContent=i.value;li.onclick=()=>li.classList.toggle('d');l.append(li);i.value=''}
+</script>
